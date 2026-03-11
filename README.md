@@ -2,6 +2,8 @@
 
 Nexus Video is a high-performance, multi-peer video chat application built with Next.js, TypeScript, and Socket.io. It utilizes a mesh topology for peer-to-peer communication, ensuring low latency and direct data transfer between participants.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Bhargavitalatam/Video_chat_application)
+
 ## Features
 
 - **P2P Video & Audio**: Real-time communication using WebRTC.
@@ -57,6 +59,17 @@ The application follows a **Mesh Topology**. In this model, every participant es
    docker ps
    ```
    The container should show `(healthy)` status.
+
+### Production Deployment (Render)
+
+This project is configured for one-click deployment on **Render** using the included `render.yaml` Blueprint.
+
+1.  **Direct Deploy**: Click the "Deploy to Render" button at the top of this README.
+2.  **Manual Blueprint**:
+    - Log in to [Render](https://dashboard.render.com).
+    - Click **New +** and select **Blueprint**.
+    - Connect this GitHub repository.
+    - Render will automatically detect `render.yaml` and provision the service.
 
 ## Tech Stack
 
